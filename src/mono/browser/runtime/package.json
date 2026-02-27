@@ -32,7 +32,7 @@
     "fast-glob": "3.3.2",
     "git-commit-info": "2.0.2",
     "magic-string": "0.30.10",
-    "rollup": "4.34.9",
+    "rollup": "4.59.0",
     "rollup-plugin-dts": "6.1.1",
     "terser": "5.31.1",
     "tslib": "2.6.3",
